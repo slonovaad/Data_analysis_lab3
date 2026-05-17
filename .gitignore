@@ -1,3 +1,9 @@
+output.mp4
+input.mp4
+annotations.xml
+coco_dataset
+.idea
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
